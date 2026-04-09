@@ -1,0 +1,22 @@
+.placeholder {
+  padding: 1.25rem;
+}
+
+.frame {
+  position: relative;
+  min-height: 30rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.image {
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .frame {
+    min-height: 22rem;
+  }
+}

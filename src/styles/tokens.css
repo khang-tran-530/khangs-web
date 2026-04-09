@@ -1,0 +1,45 @@
+:root {
+  --font-display:
+    "Avenir Next", "Avenir", "Segoe UI", "Helvetica Neue", "Arial Nova", sans-serif;
+  --font-body:
+    "Inter Tight", "SF Pro Display", "Segoe UI", "Helvetica Neue", "Arial Nova", sans-serif;
+  --font-mono:
+    "IBM Plex Mono", "SFMono-Regular", "SF Mono", "Consolas", "Liberation Mono", monospace;
+  --color-bg: #050507;
+  --color-surface: rgba(15, 18, 24, 0.66);
+  --color-surface-strong: rgba(18, 22, 29, 0.84);
+  --color-surface-soft: rgba(255, 255, 255, 0.035);
+  --color-border: rgba(255, 255, 255, 0.12);
+  --color-border-strong: rgba(255, 255, 255, 0.18);
+  --color-text-primary: #f5f7fb;
+  --color-text-secondary: rgba(226, 231, 240, 0.76);
+  --color-text-muted: rgba(188, 194, 206, 0.6);
+  --color-accent: #b45cff;
+  --color-accent-soft: rgba(180, 92, 255, 0.24);
+  --color-highlight: rgba(255, 255, 255, 0.5);
+  --color-focus: #d195ff;
+  --shadow-soft: 0 24px 80px rgba(0, 0, 0, 0.32);
+  --shadow-panel: 0 18px 70px rgba(0, 0, 0, 0.34);
+  --shadow-glow: 0 0 40px rgba(180, 92, 255, 0.18);
+  --blur-panel: blur(22px) saturate(145%);
+  --radius-sm: 16px;
+  --radius-md: 24px;
+  --radius-lg: 32px;
+  --radius-pill: 999px;
+  --content-max: 1200px;
+  --content-wide: 1320px;
+  --space-1: 0.5rem;
+  --space-2: 0.75rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 4.5rem;
+  --space-8: 6rem;
+  --space-9: 8rem;
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-slow: 600ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.16, 1, 0.3, 1);
+}

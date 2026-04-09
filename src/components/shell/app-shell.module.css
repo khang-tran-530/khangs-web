@@ -1,0 +1,43 @@
+.page {
+  position: relative;
+  isolation: isolate;
+}
+
+.skipLink {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-pill);
+  background: rgba(0, 0, 0, 0.82);
+  color: var(--color-text-primary);
+  transition: top var(--duration-fast) var(--ease-out);
+}
+
+.skipLink:focus-visible {
+  top: 1rem;
+}
+
+.aurora,
+.noise {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.aurora {
+  background:
+    radial-gradient(circle at 52% 16%, rgba(189, 98, 255, 0.15), transparent 22%),
+    radial-gradient(circle at 72% 36%, rgba(90, 122, 255, 0.06), transparent 18%);
+  filter: blur(52px);
+  opacity: 0.64;
+  z-index: -2;
+}
+
+.noise {
+  opacity: 0.04;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.8) 0.6px, transparent 0.6px);
+  background-size: 14px 14px;
+  z-index: -1;
+}

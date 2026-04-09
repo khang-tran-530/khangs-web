@@ -1,0 +1,130 @@
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: calc(100svh - 5.9rem);
+  margin: 0 auto;
+  padding: 0.45rem 0 0.9rem;
+  overflow: visible;
+}
+
+.inner {
+  position: relative;
+  z-index: 2;
+  width: min(var(--content-wide), calc(100% - 2rem));
+  min-height: calc(100svh - 6.35rem);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  padding-block: 0.75rem 0.5rem;
+}
+
+.copy {
+  position: relative;
+  z-index: 3;
+  width: min(100%, 34rem);
+  padding: 0.4rem 0;
+}
+
+.sceneWrap {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  transform: translateX(15rem);
+}
+
+.eyebrow {
+  margin-bottom: 0.8rem;
+  color: rgba(222, 226, 237, 0.64);
+  font-family: var(--font-mono), monospace;
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(2.85rem, 2.8vw, 1.75rem);
+  line-height: 0.91;
+  letter-spacing: -0.07em;
+  max-width: 17ch;
+  text-wrap: balance;
+}
+
+.description {
+  margin-top: 1rem;
+  max-width: 28rem;
+  color: var(--color-text-secondary);
+  font-size: clamp(0.96rem, 1vw, 1.04rem);
+  line-height: 1.62;
+  text-wrap: balance;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 1.35rem;
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    min-height: calc(100svh - 5.65rem);
+  }
+
+  .inner {
+    min-height: calc(100svh - 6.05rem);
+    grid-template-columns: minmax(18rem, 0.94fr) minmax(18rem, 1.06fr);
+    gap: 1.6rem;
+  }
+
+  .copy {
+    width: min(100%, 27rem);
+  }
+
+  .title {
+    font-size: clamp(2.5rem, 4.2vw, 3.95rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+    padding-top: 0.35rem;
+  }
+
+  .inner {
+    width: min(calc(100% - 1.25rem), var(--content-wide));
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    justify-items: center;
+    padding-block: 0.55rem 0;
+  }
+
+  .copy {
+    width: min(100%, 30rem);
+    order: 2;
+  }
+
+  .sceneWrap {
+    order: 1;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .title {
+    font-size: clamp(2.35rem, 10vw, 3.45rem);
+    max-width: 9.4ch;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
