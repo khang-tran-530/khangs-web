@@ -11,8 +11,8 @@ export default function AboutPage() {
       <NavBar />
       <main id="main-content">
         <AboutHeroSection />
-        <QASection />
         <VisualGallerySection />
+        <QASection />
       </main>
       <Footer />
     </AppShell>

@@ -2,7 +2,7 @@ export const navItems = [
   { href: "/#work", label: "Work" },
   { href: "/about", label: "About" },
   {
-    href: "https://drive.google.com/file/d/1nLt0DAec4b5gTwFAfcgMoTZy6PT4Cg3k/view?usp=drive_link",
+    href: "https://drive.google.com/file/d/1nLt0DAec4b5gTwFAfcgMoTZy6PT4Cg3k/view?usp=sharing",
     label: "Resume",
   },
 ];
@@ -111,7 +111,7 @@ export const galleryItems = [
   },
   {
     title: "Waterfall Hike",
-    caption: "A beautiful hike in Oregon with my friends",
+    caption: "A beautiful hike in Oregon with my friends.",
     src: "/images/landscape3.png",
     alt: "Ocean water in motion with textured blue-green waves.",
     width: 1200,
@@ -158,5 +158,5 @@ export const contactLinks = [
   { label: "Email", href: "klaister002@gmail.com" },
   { label: "GitHub", href: "https://github.com/khang-tran-530" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/khangtran-/" },
-  { label: "Resume", href: "https://drive.google.com/file/d/1nLt0DAec4b5gTwFAfcgMoTZy6PT4Cg3k/view?usp=drive_link" },
+  { label: "Resume", href: "https://drive.google.com/file/d/1nLt0DAec4b5gTwFAfcgMoTZy6PT4Cg3k/view?usp=sharing" },
 ];
